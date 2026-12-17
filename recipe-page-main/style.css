@@ -1,0 +1,256 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --white: hsl(0, 0%, 100%);
+
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+
+    --brown-800: hsl(14, 45%, 36%);
+
+    --rose-800: hsl(350, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    background-color: var(--stone-100);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    color: var(--stone-600);
+    line-height: 1.5;
+
+    min-height: 100vh;
+    padding: 120px 20px;
+}
+
+/* =========================
+   RECIPE CARD
+========================= */
+
+.recipe-card {
+    max-width: 736px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--white);
+    border-radius: 24px;
+}
+
+/* =========================
+   RECIPE IMAGE
+========================= */
+
+.recipe-image {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+/* =========================
+   MAIN TITLE
+========================= */
+
+h1 {
+    font-family: 'Young Serif', serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--stone-900);
+    margin-bottom: 24px;
+}
+
+/* =========================
+   SECTION TITLES
+========================= */
+
+h2 {
+    font-family: 'Young Serif', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--brown-800);
+    margin-bottom: 20px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description {
+    margin-bottom: 30px;
+}
+
+/* =========================
+   PREPARATION
+========================= */
+
+.preparation {
+    background-color: var(--rose-50);
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.preparation h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--rose-800);
+    margin-bottom: 12px;
+}
+
+/* =========================
+   LISTS
+========================= */
+
+ul,
+ol {
+    padding-left: 24px;
+}
+
+li {
+    padding-left: 16px;
+    margin-bottom: 12px;
+}
+
+li:last-child {
+    margin-bottom: 0;
+}
+
+li::marker {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+.preparation li::marker {
+    color: var(--rose-800);
+}
+
+/* =========================
+   TEXT BOLD
+========================= */
+
+strong {
+    color: var(--stone-900);
+    font-weight: 700;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.content-section {
+    margin-bottom: 30px;
+}
+
+/* =========================
+   SEPARATORS
+========================= */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--stone-150);
+    margin: 30px 0;
+}
+
+/* =========================
+   NUTRITION TABLE
+========================= */
+
+.nutrition p {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 12px 30px;
+    border-bottom: 1px solid var(--stone-150);
+}
+
+td:nth-child(2) {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.attribution {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.attribution a {
+    color: var(--brown-800);
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 0;
+    }
+
+    .recipe-card {
+        width: 100%;
+        padding: 0 32px 32px;
+        border-radius: 0;
+    }
+
+    .recipe-image {
+        width: calc(100% + 64px);
+        max-width: none;
+        margin-left: -32px;
+        border-radius: 0;
+        margin-bottom: 32px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .preparation {
+        padding: 24px;
+    }
+
+    .attribution {
+        margin-top: 0;
+        padding: 15px;
+    }
+}
+*
